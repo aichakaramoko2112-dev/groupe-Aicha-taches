@@ -16,3 +16,5 @@ Ce projet est une application web permettant de gérer une liste de tâches.
 
 ## Utilisation
 Ouvrir le fichier index.html dans un navigateur web.
+## Auteur
+Projet réalisé dans le cadre de l'évaluation pratique DevOps et Gestion de versions à l'UIYA.
